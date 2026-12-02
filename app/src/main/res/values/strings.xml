@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">HelpRide</string>
+    <string name="nav_admin">Admin</string>
+    <string name="nav_partner">Partner</string>
+    <string name="nav_customer">Services</string>
+    <string name="cd_supabase_setup">Supabase setup and SQL schema</string>
+    <string name="cd_admin_lock">Lock admin dashboard</string>
+    <string name="cd_logout">Log out of current portal</string>
+    <string name="cd_upi_qr">Admin bank UPI QR code</string>
+    <string name="cd_kyc_document">Partner KYC verification document</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_copy_sql">Copy SQL schema</string>
+    <string name="cd_delete_category">Remove service category</string>
+    <string name="cd_edit_category">Edit category base charge</string>
+</resources>
