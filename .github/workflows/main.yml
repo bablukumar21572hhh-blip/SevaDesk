@@ -9,10 +9,6 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-      - name: Accept Android Licenses
-        run: yes | sdkmanager --licenses || true
       - name: Create dummy env
         run: echo "GEMINI_API_KEY=dummy_key" > .env
       - uses: gradle/actions/setup-gradle@v4
